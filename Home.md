@@ -15,4 +15,8 @@ The first step in the spectrum analysis is to split the song up by its major par
 
 <img src="https://github.com/phi-line/oolong/blob/master/docs/images/smb_segmentation.png" alt="song segmentation" width=1920 height=auto>
 
+Visibly, we can see the major portion of the song signified as the green segments. Oolong will now find said portion by summing all distinct segments and choosing the largest. An N beat slice (8 beats, 16 beats, etc.) will be recorded using the major segment's local BPM in the calculation. This process allows us to capture what is usually the most significant portion of the song - a small bit of data that represents a song as a whole.
+
+This technique is arguably very flawed as it varies on the local BPM of the segment. In practice, 
+
 
