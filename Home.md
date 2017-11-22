@@ -13,4 +13,6 @@ What this will do is scan for all audio files in the given folder and create a d
 
 The first step in the spectrum analysis is to split the song up by its major parts. This is achieved by use of an algorithm by [Brian McFee ](https://bmcfee.github.io/), author of Librosa. The result is something that looks like this:
 
+<img src="https://github.com/phi-line/oolong/blob/master/docs/images/smb_segmentation.png" alt="song segmentation" width=1920 height=auto>
+
 
